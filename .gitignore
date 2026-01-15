@@ -1,0 +1,29 @@
+### Python ###
+__pycache__/
+*.py[cod]
+*$py.class
+
+### Environments ###
+venv/
+env/
+.env
+
+### Data ###
+data/
+
+### IDE Settings ###
+.idea/
+.vscode/
+
+### Jupyter Notebooks ###
+.ipynb_checkpoints/
+
+### OS Generated ###
+.DS_Store
+Thumbs.db
+
+### Logs & Artifacts ###
+*.log
+
+### Documentation & Scripts ###
+presentation_script.md

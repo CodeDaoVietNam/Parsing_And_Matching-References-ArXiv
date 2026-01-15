@@ -1,0 +1,22 @@
+numpy>=1.23
+pandas>=1.5
+scikit-learn>=1.3
+tqdm>=4.66
+scipy>=1.10
+# --- NLP & Text Processing ---
+nltk>=3.8
+# Thư viện tính độ tương đồng chuỗi 
+textdistance>=4.6       # Dùng để tính Jaccard, Cosine, Levenshtein
+rapidfuzz>=3.0          # Bản tối ưu tốc độ cao của FuzzyWuzzy (để so sánh title nhanh)
+
+# --- Visualization (Cho Notebook & Báo cáo) ---
+matplotlib>=3.7
+seaborn>=0.12           # Vẽ biểu đồ phân phối (Distribution plot) 
+
+# --- Utilities ---
+jupyter>=1.0            # Để chạy file .ipynb
+notebook>=6.5
+
+# --- Deep Learning & Embeddings ---
+sentence-transformers>=2.2
+torch>=2.0
